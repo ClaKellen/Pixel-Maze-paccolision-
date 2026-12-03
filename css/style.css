@@ -1,0 +1,233 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10141C;
+    color: #E8EDF5;
+    font-family: 'Press Start 2P', monospace;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px 0;
+}
+
+.game-container {
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+}
+
+/* CABEÇALHO */
+
+.game-header {
+    margin-bottom: 20px;
+}
+
+.game-header h1 {
+    color: #D6B34A;
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    padding: 18px;
+    background: #191F2A;
+    border: 1px solid #303744;
+    border-radius: 8px;
+}
+
+.game-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.game-info span {
+    font-size: 8px;
+    color: #929BAA;
+}
+
+.game-info strong {
+    font-size: 12px;
+    color: #E8EDF5;
+}
+
+/* ÁREA DO JOGO */
+
+.game-board {
+    position: relative;
+    background: #090C12;
+    border: 1px solid #303744;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+/* MENU INICIAL */
+
+.game-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+    padding: 20px;
+
+    background: rgba(16, 20, 28, 0.96);
+    z-index: 10;
+}
+
+.hero-art {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 5px auto;
+}
+
+.hero-art img {
+    display: block;
+    width: 220px;
+    max-width: 65%;
+    height: auto;
+    object-fit: contain;
+}
+
+.game-overlay h2 {
+    color: #D6B34A;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.game-overlay p {
+    font-size: 9px;
+    line-height: 1.8;
+    color: #929BAA;
+}
+
+/* BOTÕES */
+
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.game-overlay button {
+    background: #D6B34A;
+    color: #171717;
+
+    border: 1px solid #D6B34A;
+    border-radius: 5px;
+
+    padding: 16px 25px;
+    min-width: 220px;
+
+    font-family: inherit;
+    font-size: 9px;
+
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.game-overlay button:hover {
+    background: #E8C96D;
+    transform: translateY(-2px);
+}
+
+.game-overlay button:active {
+    transform: translateY(0);
+}
+
+/* RODAPÉ */
+
+.game-footer {
+    margin-top: 20px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    font-size: 8px;
+    color: #929BAA;
+}
+
+.game-footer p {
+    width: 100%;
+    color: #D6B34A;
+}
+
+/* TELAS MENORES */
+
+@media (max-width: 600px) {
+
+    .game-container {
+        width: 96%;
+    }
+
+    .game-header h1 {
+        font-size: 17px;
+    }
+
+    .game-info {
+        padding: 14px 8px;
+    }
+
+    .game-info span {
+        font-size: 6px;
+    }
+
+    .game-info strong {
+        font-size: 9px;
+    }
+
+    .hero-art img {
+        width: 160px;
+    }
+
+    .game-overlay h2 {
+        font-size: 14px;
+    }
+
+    .game-overlay p {
+        font-size: 7px;
+    }
+
+    .game-overlay button {
+        font-size: 7px;
+        padding: 13px 18px;
+        min-width: 190px;
+    }
+
+    .game-footer {
+        font-size: 6px;
+        gap: 12px;
+    }
+}

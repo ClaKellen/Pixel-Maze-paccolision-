@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PACCOLISION</title>
+
+    <link rel="icon" type="image/jpeg" href="assets/icon.jpe">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <h1>PAC-COLISION</h1>
+
+            <div class="game-info">
+                <div>
+                    <span>SCORE</span>
+                    <strong id="score">000000</strong>
+                </div>
+
+                <div>
+                    <span>LEVEL</span>
+                    <strong id="level">01</strong>
+                </div>
+
+                <div>
+                    <span>LIVES</span>
+                    <strong id="lives">3</strong>
+                </div>
+            </div>
+        </header>
+
+        <section class="game-board">
+
+            <canvas id="gameCanvas"></canvas>
+
+            <div class="game-overlay" id="gameOverlay">
+
+                <div class="hero-art">
+                    <img src="assets/pacman.jpe" alt="PAC-COLISION">
+                </div>
+
+                <h2 id="overlayTitle">PAC-COLISION</h2>
+
+                <p id="overlayMessage">
+                    Prepare-se para começar!
+                </p>
+
+                <div class="menu-buttons">
+                    <button id="startButton">
+                        START GAME
+                    </button>
+
+                    <button id="restartButton" style="display: none;">
+                        RESTART
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="game-footer">
+            <p>CONTROLES</p>
+            <span>↑ ↓ ← → MOVIMENTAR</span>
+            <span>ESC PAUSAR</span>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

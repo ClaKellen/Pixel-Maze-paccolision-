@@ -1,0 +1,107 @@
+# 🎮 PAC-COLISION
+
+Um jogo de labirinto inspirado nos clássicos arcades, desenvolvido com HTML, CSS e JavaScript.
+
+O objetivo é explorar os labirintos, coletar pontos, escapar dos fantasmas, e  lembrando que o prototipo só tem 2 leveis!
+
+## 🕹️ Sobre o projeto
+
+PAC-COLISION é um projeto de jogo 2D desenvolvido utilizando Canvas API e JavaScript com módulos ES6.
+
+O projeto busca combinar a nostalgia dos jogos arcade com mecânicas próprias, como fantasmas que perseguem o jogador, disparos de bolas de fogo (oque ainda acho que precisa de uma melhora) e mapas com diferentes configurações.
+
+## ✨ Funcionalidades
+
+- Movimentação do jogador pelo labirinto.
+- Sistema de pontuação.
+- Sistema de vidas.
+- Progressão entre níveis.
+- Fantasmas com comportamento de perseguição.
+- Fantasmas capazes de disparar bolas de fogo.
+- Detecção de colisões com paredes e inimigos.
+- Sistema de bônus e coleta de itens.
+- Reinício da partida.
+- Interface com placar, nível e vidas.
+- Mapas com layouts diferentes.
+
+## 🛠️ Tecnologias utilizadas
+
+- **HTML5:** estrutura da aplicação.
+- **CSS3:** estilização e interface.
+- **JavaScript:** lógica e mecânicas do jogo.
+- **Canvas API:** renderização dos elementos gráficos.
+- **ES6 Modules:** organização do código em módulos.
+
+## 📁 Estrutura do Projeto
+
+```
+pixel-maze/
+├── assets/
+│   ├── icon.jpe         # Ícone da aba do navegador / identidade visual
+│   └── pacman.jpe       # Arte/imagem do personagem e/ou tela inicial
+├── css/
+│   └── style.css        # Estilo visual, layout do tabuleiro, HUD e botões
+├── js/
+│   ├── audio.js         # Controle de efeitos sonoros e áudio do jogo
+│   ├── bonuses.js       # Itens especiais/bônus que aparecem durante a partida
+│   ├── config.js        # Constantes, velocidades, pontuações e configurações gerais
+│   ├── game.js          # Loop principal do jogo, estados, pausa e regras da partida
+│   ├── ghosts.js        # Comportamento, movimentação e colisões dos fantasmas/inimigos
+│   ├── level2.js        # Configuração e/ou lógica específica do nível 2
+│   ├── main.js          # Ponto de entrada: inicializa o jogo e liga eventos da interface
+│   ├── map.js           # Matriz do mapa, paredes, corredores e pontos coletáveis
+│   ├── player.js        # Lógica, movimentação, vidas e colisões do jogador
+│   └── projectiles.js   # Controle de projéteis/ataques na tela
+├── index.html           # Estrutura HTML principal, canvas, overlay e HUD
+└── README               # Documentação do projeto
+```
+
+## 🧩 Responsabilidade de cada arquivo
+
+* **`assets/icon.jpe`**: Imagem utilizada como ícone (favicon) na aba do navegador e/ou emblema visual.
+* **`assets/pacman.jpe`**: Arte visual associada ao jogador/personagem ou arte de destaque do jogo.
+* **`css/style.css`**: Define cores, fontes, layout responsivo, HUD, overlay inicial e estilos dos botões.
+* **`js/audio.js`**: Gerencia a reprodução dos efeitos sonoros e configurações de áudio.
+* **`js/bonuses.js`**: Controla a aparição, duração e pontuação/efeito dos bônus no mapa.
+* **`js/config.js`**: Reúne parâmetros ajustáveis do jogo para facilitar balanceamento e manutenção.
+* **`js/game.js`**: Coordena o ciclo de atualização e renderização (*game loop*), pontuação, vidas, pausa e fases.
+* **`js/ghosts.js`**: Define a movimentação, rotas/comportamento e colisões dos inimigos.
+* **`js/level2.js`**: Contém os dados ou regras específicas para a segunda fase.
+* **`js/main.js`**: Inicia a aplicação, referencia os elementos da tela e conecta os controles e botões.
+* **`js/map.js`**: Interpreta a matriz numérica do labirinto e renderiza paredes, caminhos e itens coletáveis.
+* **`js/player.js`**: Controla posição, direção, colisão com paredes, coleta de itens e perda de vida do jogador.
+* **`js/projectiles.js`**: Gerencia o surgimento, deslocamento e colisão de projéteis durante a partida.
+* **`index.html`**: Página principal que carrega o estilo, o ícone, o `<canvas>` e os scripts modulares.
+* **`README`**: Guia com informações gerais e organização do projeto[cite: 13].
+
+## 🚀 Como executar
+
+1. Faça o download ou clone este repositório.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Execute o arquivo `index.html` utilizando uma extensão de servidor local, como Live Server.
+4. Abra o endereço disponibilizado pelo servidor no navegador.
+
+**Importante:** como o projeto utiliza módulos JavaScript, recomenda-se executá-lo por meio de um servidor local, em vez de abrir o HTML diretamente pelo sistema de arquivos.
+
+## 🎯 Controles
+
+| Tecla | Ação |
+|---|---|
+| ↑ | Mover para cima |
+| ↓ | Mover para baixo |
+| ← | Mover para esquerda |
+| → | Mover para direita |
+| ESC | Pausar o jogo |
+
+## 🧩 Desenvolvimento
+
+O projeto está em desenvolvimento e novas funcionalidades, ajustes de jogabilidade e melhorias visuais podem ser adicionados ao longo do tempo.
+
+## 👩‍💻 Autoria
+
+Desenvolvido como projeto pessoal de programação, com foco no aprendizado de JavaScript, lógica de jogos, organização modular e desenvolvimento web.
+
+---
+
+**PAC-COLISION**  
+*Entre no labirinto. Colete os pontos. Sobreviva aos fantasmas.*
